@@ -17,43 +17,43 @@ function FAQSection({ theme }: FAQSectionProps) {
   const faqData = [
     {
       id: 1,
-      question: "Where is the carnival located?",
-      answer: "At the Wonderland Fairgrounds, just outside the city center. Free shuttle service is available from downtown every 30 minutes."
+      question: "What is Indo LeLongLegs?",
+      answer: "Indo LeLongLegs is a community-driven meme coin on the Solana blockchain. It's all about having fun, building community, and celebrating the longest legs in crypto!"
     },
     {
       id: 2,
-      question: "Are there height restrictions for rides?",
-      answer: "Yes, some rides have height requirements for safety. Children under 42 inches must be accompanied by an adult on most rides."
+      question: "How do I buy LELONG tokens?",
+      answer: "You can buy LELONG tokens on various decentralized exchanges (DEX) that support Solana. Use your favorite Solana wallet and swap SOL for LELONG tokens."
     },
     {
       id: 3,
-      question: "Is the carnival family-friendly?",
-      answer: "Absolutely! We have rides and attractions for all ages, from gentle kiddie rides to thrilling roller coasters for teens and adults."
+      question: "Is this a safe investment?",
+      answer: "Like all meme coins, LELONG carries risks. Do your own research (DYOR) and only invest what you can afford to lose. We're transparent about our tokenomics and community-driven development."
     },
     {
       id: 4,
-      question: "How much do rides cost?",
-      answer: "Individual ride tickets are $3-8 each, or you can purchase unlimited ride wristbands for $45/day. Game tokens are sold separately."
+      question: "What's the total supply?",
+      answer: "The total supply of LELONG is 1 billion tokens. This fixed supply helps maintain scarcity and value for long-term holders."
     },
     {
       id: 5,
-      question: "Is the carnival accessible?",
-      answer: "Yes! All pathways are wheelchair accessible, and we have accessible restrooms and designated viewing areas for shows."
+      question: "How can I join the community?",
+      answer: "Join our Discord, follow us on Twitter, and become part of the LELONG family! We have an active community of meme enthusiasts and crypto lovers."
     },
     {
       id: 6,
-      question: "Can I bring my own food?",
-      answer: "Outside food is not permitted, but we have amazing carnival treats like cotton candy, funnel cakes, corn dogs, and fresh lemonade!"
+      question: "What makes LELONG different?",
+      answer: "Our unique branding with the longest legs in crypto, combined with a fun and welcoming community, sets us apart. We're not just a meme coin - we're a movement!"
     },
     {
       id: 7,
-      question: "What happens if it rains?",
-      answer: "Most rides operate rain or shine, but some may close during severe weather for safety. Indoor games and food stands remain open."
+      question: "Is there a roadmap?",
+      answer: "Yes! We have plans for community governance, exchange listings, and exciting partnerships. Check our website for the latest updates on our development roadmap."
     },
     {
       id: 8,
-      question: "Can I win real prizes at games?",
-      answer: "Yes! Our carnival games offer real prizes including stuffed animals, toys, and electronics. Every game is winnable with skill and luck!"
+      question: "How do I stay updated?",
+      answer: "Follow our official Twitter, join our Discord server, and check our website regularly for announcements. We keep our community informed every step of the way!"
     }
   ];
 
@@ -66,8 +66,8 @@ function FAQSection({ theme }: FAQSectionProps) {
       <div className="text-center mb-12">
         <BadgePill theme={theme} emoji="❓" text="FAQ" />
         <h2 className={`text-5xl md:text-6xl font-['Ranchers'] ${theme.text} mb-8 drop-shadow-lg`}>
-          KNOW BEFORE<br />
-          YOU RIDE
+          QUESTIONS?<br />
+          WE'VE GOT ANSWERS
         </h2>
       </div>
 

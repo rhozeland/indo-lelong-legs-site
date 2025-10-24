@@ -12,11 +12,11 @@ function ScheduleSection({ theme }: ScheduleSectionProps) {
   return (
     <div className={`bg-gradient-to-r ${theme.gradient} py-12 px-8`}>
       <div className="max-w-6xl mx-auto">
-        <div className="grid grid-cols-1 md:grid-cols-5 gap-8 text-center text-white items-center">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 text-center text-white items-center">
           <div>
-            <h3 className="text-lg font-normal opacity-90">Date</h3>
+            <h3 className="text-lg font-normal opacity-90">Total Supply</h3>
             <div className="text-4xl font-['Ranchers'] font-bold">
-              28 JUL
+              1 BILLION
             </div>
           </div>
           
@@ -26,9 +26,9 @@ function ScheduleSection({ theme }: ScheduleSectionProps) {
           </div>
           
           <div>
-            <h3 className="text-lg font-normal opacity-90">Time</h3>
+            <h3 className="text-lg font-normal opacity-90">Network</h3>
             <div className="text-4xl font-['Ranchers'] font-bold">
-              12 PM
+              SOLANA
             </div>
           </div>
           
@@ -38,9 +38,9 @@ function ScheduleSection({ theme }: ScheduleSectionProps) {
           </div>
           
           <div>
-            <h3 className="text-lg font-normal opacity-90">City</h3>
+            <h3 className="text-lg font-normal opacity-90">Status</h3>
             <div className="text-4xl font-['Ranchers'] font-bold">
-              NY, USA
+              LIVE
             </div>
           </div>
         </div>

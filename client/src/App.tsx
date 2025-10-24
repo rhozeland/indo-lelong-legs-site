@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import './index.css';
 import AboutContent from './pages/AboutPage';
-import AgendaContent from './pages/AgendaPage';
+import FeaturesContent from './pages/FeaturesPage';
 import TicketsContent from './pages/TicketsPage';
 import { tabs } from './config/tabs';
 import { getThemeClasses } from './utils/theme';
@@ -101,7 +101,7 @@ function AppContent() {
 
           <div className={`h-full overflow-y-auto py-8 relative z-10 ${isMobile ? 'px-4' : ''}`}>
             {activeTab === 'about' && <AboutContent theme={currentTheme} />}
-            {activeTab === 'agenda' && <AgendaContent theme={currentTheme} />}
+            {activeTab === 'agenda' && <FeaturesContent theme={currentTheme} />}
             {activeTab === 'tickets' && <TicketsContent theme={currentTheme} />}
           </div>
         </div>
